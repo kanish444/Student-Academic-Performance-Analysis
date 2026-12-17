@@ -1,0 +1,23 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE and editor settings
+.idea/
+.vscode/
+
+# Temporary test, cache, and log files
+verify_*.py
+.pytest_cache/
+*.tmp
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db

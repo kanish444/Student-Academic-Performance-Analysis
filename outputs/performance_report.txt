@@ -1,0 +1,91 @@
+======================================================================
+STUDENT ACADEMIC PERFORMANCE ANALYSIS - FINAL REPORT
+Codomax Digital Solutions - Data Science Internship | Task 1
+======================================================================
+
+1. PROJECT DESCRIPTION
+----------------------------------------------------------------------
+This Python-based Data Science project loads student academic marks from CSV, validates and cleans the records, calculates student totals, averages, percentages, grades, and pass/fail statuses, generates statistical insights, and exports visual charts and a structured performance report.
+
+2. DATASET OVERVIEW
+----------------------------------------------------------------------
+  Source File         : students.csv
+  Total Students      : 10
+  Evaluated Subjects  : Maths, Science, English, Computer
+  Pass Criteria       : Minimum 40 marks in every subject
+
+3. SUBJECT-WISE AVERAGE MARKS
+----------------------------------------------------------------------
+  - Maths     : 70.90
+  - Science   : 70.80
+  - English   : 74.50
+  - Computer  : 73.50
+
+4. STUDENT-WISE PERFORMANCE SUMMARY
+----------------------------------------------------------------------
+Student_ID         Name  Maths  Science  English  Computer  Total  Average  Percentage Grade Status
+      S001 Aarav Sharma     88       84       76        92    340    85.00       85.00     A   Pass
+      S002   Diya Patel     95       91       89        94    369    92.25       92.25    A+   Pass
+      S003  Rohan Verma     62       58       71        65    256    64.00       64.00     C   Pass
+      S004   Sneha Nair     79       85       82        77    323    80.75       80.75     A   Pass
+      S005  Kabir Mehta     45       52       60        48    205    51.25       51.25     D   Pass
+      S006  Ananya Iyer     91       89       93        88    361    90.25       90.25    A+   Pass
+      S007 Vikram Singh     54       49       57        63    223    55.75       55.75     D   Pass
+      S008  Meera Joshi     73       78       80        74    305    76.25       76.25     B   Pass
+      S009   Aditya Rao     38       42       51        44    175    43.75       43.75     F   Fail
+      S010    Priya Das     84       80       86        90    340    85.00       85.00     A   Pass
+
+5. TOP-PERFORMING & LOWEST-PERFORMING STUDENTS
+----------------------------------------------------------------------
+  Top-Performing Student(s):
+    * S002 - Diya Patel (Total: 369, Average: 92.25, Grade: A+, Status: Pass)
+  Lowest-Performing Student(s):
+    * S009 - Aditya Rao (Total: 175, Average: 43.75, Grade: F, Status: Fail)
+
+6. GRADE DISTRIBUTION
+----------------------------------------------------------------------
+  - Grade A+: 2 student(s) (20.00%)
+  - Grade A : 3 student(s) (30.00%)
+  - Grade B : 1 student(s) (10.00%)
+  - Grade C : 1 student(s) (10.00%)
+  - Grade D : 2 student(s) (20.00%)
+  - Grade F : 1 student(s) (10.00%)
+
+7. PASS & FAIL STATISTICS
+----------------------------------------------------------------------
+  Class Average   : 72.42
+  Highest Average : 92.25
+  Lowest Average  : 43.75
+  Passed Students : 9
+  Failed Students : 1
+  Pass Percentage : 90.00%
+  Fail Percentage : 10.00%
+
+8. SUBJECT BENCHMARKS
+----------------------------------------------------------------------
+  Best-Performing Subject(s)   : English (74.50)
+  Weakest-Performing Subject(s): Science (70.80)
+
+9. STUDENTS NEEDING IMPROVEMENT
+----------------------------------------------------------------------
+  Students with Average < 50 (1):
+    - S009 - Aditya Rao (Total: 175, Average: 43.75, Grade: F, Status: Fail)
+  Students with Fail Status (1):
+    - S009 - Aditya Rao (Total: 175, Average: 43.75, Grade: F, Status: Fail)
+  Combined Students Needing Additional Support (1):
+    - Aditya Rao (S009) - Average: 43.75, Grade: F, Status: Fail [Average < 50 & Fail status (< 40 in one or more subjects)]
+
+10. OVERALL CLASS PERFORMANCE INSIGHTS
+----------------------------------------------------------------------
+  1. The class performed best in English with an average score of 74.50.
+  2. Science had the lowest class average (70.80) and needs additional attention.
+  3. Top-performing student(s): Diya Patel (S002) with an average of 92.25 (Grade A+).
+  4. Lowest-performing student(s): Aditya Rao (S009) with an average of 43.75 (Grade F).
+  5. Overall pass rate is 90.00% (9 of 10 students passed; 1 failed, 10.00%).
+  6. 1 student(s) require additional academic support (Average < 50 or Fail status): Aditya Rao.
+
+11. FINAL CONCLUSION
+----------------------------------------------------------------------
+Across the 10 evaluated students, the class achieved an overall average score of 72.42 with a pass rate of 90.00%. English emerged as the strongest subject (74.50), while Science recorded the lowest average (70.80). Targeted mentoring is recommended for the 1 student(s) identified as needing additional academic support, alongside extra practice in Science.
+
+======================================================================
